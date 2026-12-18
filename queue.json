@@ -1,0 +1,6 @@
+{
+  "_how": "Only reels the user approved in chat are listed here. The daily post task posts the entry whose post_date (Singapore date) is today, once. status: approved = waiting, posted = done.",
+  "reels": [
+    {"episode": "snooze-01", "reel": 7, "post_date": "2026-12-17", "status": "posted", "media_id": "18111779714526046"}
+  ]
+}
