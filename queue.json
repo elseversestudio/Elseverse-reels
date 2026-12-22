@@ -1,6 +1,23 @@
 {
   "_how": "Only reels the user approved in chat are listed here. The daily post task posts the entry whose post_date (Singapore date) is today, once. status: approved = waiting, posted = done.",
   "reels": [
-    {"episode": "snooze-01", "reel": 7, "post_date": "2026-12-17", "status": "posted", "media_id": "18111779714526046"}
+    {
+      "episode": "snooze-01",
+      "reel": 7,
+      "post_date": "2026-12-17",
+      "status": "posted",
+      "media_id": "18111779714526046"
+    },
+    {
+      "episode": "santa-02",
+      "reel": 8,
+      "post_date": "2026-12-23",
+      "slot": "am",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/santa-02.mp4",
+      "caption": "he just wanted his presents 💀\n\nsend this to the friend who's definitely getting coal\n\nvoices: elevenlabs\n#whatif #santa #christmas #3danimation #elseverse",
+      "comment": "be honest are u getting coal this year",
+      "alt_text": "3D low-poly what if animation: what if Santa delivered presents at real speed. Santa's sleigh hits 3,000 miles per second, breaks the sound barrier over a snowy city at night, the reindeer noses glow red-hot, and 26,000 presents a second smash through rooftops until Miguel opens his gift and finds a lump of coal. Funny Christmas what if reel."
+    }
   ]
 }
