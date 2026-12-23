@@ -13,11 +13,22 @@
       "reel": 8,
       "post_date": "2026-12-23",
       "slot": "am",
-      "status": "approved",
+      "status": "posted",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/santa-02.mp4",
       "caption": "he just wanted his presents 💀\n\nsend this to the friend who's definitely getting coal\n\nvoices: elevenlabs\n#whatif #santa #christmas #3danimation #elseverse",
       "comment": "be honest are u getting coal this year",
       "alt_text": "3D low-poly what if animation: what if Santa delivered presents at real speed. Santa's sleigh hits 3,000 miles per second, breaks the sound barrier over a snowy city at night, the reindeer noses glow red-hot, and 26,000 presents a second smash through rooftops until Miguel opens his gift and finds a lump of coal. Funny Christmas what if reel."
+    },
+    {
+      "episode": "pizza-01",
+      "reel": 9,
+      "post_date": "2026-12-24",
+      "slot": "am",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-01.mp4",
+      "caption": "he just wanted one more slice 💀\n\nsend this to the friend who always eats the last slice\n\nvoices: elevenlabs\n#whatif #pizza #3danimation #elseverse",
+      "comment": "pineapple on pizza: yes or no",
+      "alt_text": "3D low-poly what if animation: every slice Miguel eats makes his pizza twice as big. It grows from a 14 inch pizza in his kitchen to bursting through his front door, towering over a city bus, covering whole New York blocks, and finally covering all of Manhattan, until the last slice turns out to have pineapple on it. Funny food what if reel."
     }
   ]
 }
