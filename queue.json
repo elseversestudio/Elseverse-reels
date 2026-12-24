@@ -35,11 +35,22 @@
       "reel": 10,
       "post_date": "2026-12-24",
       "slot": "am",
-      "status": "approved",
+      "status": "posted",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/boss-01.mp4",
       "caption": "he was only 2 hours late 💀\n\nsend this to the friend who's always late\n\nvoices: elevenlabs\n#whatif #work #3danimation #elseverse",
       "comment": "how many times do u hit snooze be real",
       "alt_text": "3D low-poly what if animation: every time Miguel hits snooze, his boss gets twice as angry. The boss slams his desk, smashes the office window, climbs into a giant yellow mech and stomps through New York, then grows taller than the skyline, until Miguel walks into the wrecked office at 9:47 with a coffee and says traffic was crazy. Funny work what if reel."
+    },
+    {
+      "episode": "twin-01",
+      "reel": 21,
+      "post_date": "2026-12-25",
+      "slot": "am",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/twin-01.mp4",
+      "caption": "a second earth showed up in the sky. we had 21 hours.\n\nsend this to the person you'd spend them with\n\n#whatif #space #physics #3danimation #elseverse",
+      "comment": "what would u do with ur last 21 hours",
+      "alt_text": "3D low-poly first-person what if animation: what if a second Earth hit ours. A twin Earth appears over a crowded Coney Island beach in New York, the ocean pulls back and returns as a tsunami through Manhattan, and in the last minute strangers sit together on a bench watching the upside-down city of the other Earth fill the sky before the two planets collide. Physics disaster what if reel."
     }
   ]
 }
