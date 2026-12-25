@@ -24,7 +24,7 @@
       "reel": 9,
       "post_date": "2026-12-24",
       "slot": "am",
-      "status": "on_hold",
+      "status": "replaced by pizza-02",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-01.mp4",
       "caption": "he just wanted one more slice 💀\n\nsend this to the friend who always eats the last slice\n\nvoices: elevenlabs\n#whatif #pizza #3danimation #elseverse",
       "comment": "pineapple on pizza: yes or no",
@@ -46,11 +46,76 @@
       "reel": 21,
       "post_date": "2026-12-25",
       "slot": "am",
-      "status": "on_hold",
+      "status": "posted",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/twin-01.mp4",
       "caption": "a second earth showed up in the sky. we had 21 hours.\n\nsend this to the person you'd spend them with\n\n#whatif #space #physics #3danimation #elseverse",
       "comment": "what would u do with ur last 21 hours",
       "alt_text": "3D low-poly first-person what if animation: what if a second Earth hit ours. A twin Earth appears over a crowded Coney Island beach in New York, the ocean pulls back and returns as a tsunami through Manhattan, and in the last minute strangers sit together on a bench watching the upside-down city of the other Earth fill the sky before the two planets collide. Physics disaster what if reel."
+    },
+    {
+      "episode": "dig-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/dig-02.mp4",
+      "caption": "you dug straight down and didn't stop.\n\nsend this to the friend who'd actually try it\n\n#whatif #science #physics #3danimation #elseverse",
+      "comment": "how deep are u going before u quit",
+      "alt_text": "3D low-poly first-person what if animation: what if you dug through the Earth. You fall past a New York subway, crystals and glowing rock to the weightless centre of the Earth, then burst out into the Indian Ocean at night. Physics what if reel."
+    },
+    {
+      "episode": "blackhole-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/blackhole-02.mp4",
+      "caption": "1 second for you. 1 year for everyone you love.\n\nsend this to the person you'd miss the most\n\n#whatif #space #physics #3danimation #elseverse",
+      "comment": "who are u texting first",
+      "alt_text": "3D low-poly first-person what if animation: falling into a black hole where 1 second equals 1 year on Earth. Messages from a friend, Sam, keep arriving as he grows old while only seconds pass for you. Space physics what if reel."
+    },
+    {
+      "episode": "lasthuman-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/lasthuman-02.mp4",
+      "caption": "everyone's gone. you have a billion years.\n\nsend this to the one person you'd want there\n\n#whatif #space #physics #3danimation #elseverse",
+      "comment": "what are u doing on day 1",
+      "alt_text": "3D low-poly first-person what if animation: the last human alive for a billion years. New York crumbles, forests and deserts take over, and the Sun slowly swells in the sky. Future of Earth what if reel."
+    },
+    {
+      "episode": "strong-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/strong-02.mp4",
+      "caption": "every second you get twice as strong. you can't turn it off.\n\nsend this to your gym friend\n\n#whatif #strength #physics #3danimation #elseverse",
+      "comment": "what are u lifting first",
+      "alt_text": "3D low-poly first-person what if animation: every second you get twice as strong, from lifting a dog to a car, a city bus, a skyscraper and the Moon. Superpower physics what if reel."
+    },
+    {
+      "episode": "fast-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fast-02.mp4",
+      "caption": "every step doubles your speed. step 28 is almost light speed.\n\nsend this to the friend who's always late\n\n#whatif #speed #physics #3danimation #elseverse",
+      "comment": "where are u running to",
+      "alt_text": "3D low-poly first-person what if animation: every step you run twice as fast, from a sidewalk to a highway, across the ocean, into space and close to the speed of light. Speed physics what if reel."
+    },
+    {
+      "episode": "pizza-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-02.mp4",
+      "caption": "one slice. twice the pizza. every time.\n\nsend this to the friend who always takes the last slice\n\n#whatif #pizza #newyork #3danimation #elseverse",
+      "comment": "pineapple or no pineapple",
+      "alt_text": "3D low-poly first-person what if animation: every slice you eat makes your pizza twice as big, from a kitchen in New York until it covers Manhattan. Funny food what if reel."
+    },
+    {
+      "episode": "screentime-02",
+      "status": "waiting_for_final",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/screentime-02.mp4",
+      "caption": "you just wanted to check one thing.\n\nsend this to the friend who's always on their phone\n\n#whatif #screentime #phone #3danimation #elseverse",
+      "comment": "drop ur screen time today",
+      "alt_text": "3D low-poly first-person what if animation: every time you check your phone your screen time doubles, and each time you look up the room is years older. Phone addiction what if reel."
+    },
+    {
+      "episode": "fireworks-02",
+      "status": "waiting_for_final",
+      "only_on": "2027-01-01 am",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fireworks-02.mp4",
+      "caption": "every firework is twice as big as the last one.\n\nsend this to the friend who always buys too many\n\n#whatif #newyear #fireworks #3danimation #elseverse",
+      "comment": "would u light the last one",
+      "alt_text": "3D low-poly first-person what if animation: every New Year's Eve firework is twice as big as the last, from a rooftop spark to one that lights up the whole New York skyline. New Year fireworks what if reel."
     }
   ]
 }
