@@ -64,14 +64,13 @@
     },
     {
       "episode": "blackhole-02",
-      "status": "posted",
+      "status": "user_posts_with_song",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/blackhole-02.mp4",
       "caption": "1 second for you. 1 year for everyone you love.\n\nsend this to the person you'd miss the most\n\n#whatif #space #physics #3danimation #elseverse",
       "comment": "who are u texting first",
       "alt_text": "3D low-poly first-person what if animation: falling into a black hole where 1 second equals 1 year on Earth. Messages from a friend, Sam, keep arriving as he grows old while only seconds pass for you. Space physics what if reel.",
       "post_date": "2026-12-26",
-      "slot": "am",
-      "media_id": "18121705421026903"
+      "slot": "am"
     },
     {
       "episode": "lasthuman-02",
