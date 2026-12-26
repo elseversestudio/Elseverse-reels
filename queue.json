@@ -74,13 +74,14 @@
     },
     {
       "episode": "lasthuman-02",
-      "status": "approved",
+      "status": "scrapped",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/lasthuman-02.mp4",
       "caption": "everyone's gone. you have a billion years.\n\nsend this to the one person you'd want there\n\n#whatif #space #physics #3danimation #elseverse",
       "comment": "what are u doing on day 1",
       "alt_text": "3D low-poly first-person what if animation: the last human alive for a billion years. New York crumbles, forests and deserts take over, and the Sun slowly swells in the sky. Future of Earth what if reel.",
       "post_date": "2026-12-27",
-      "slot": "am"
+      "slot": "am",
+      "note": "user scrapped it Dec 26 2026; do not post"
     },
     {
       "episode": "strong-02",
