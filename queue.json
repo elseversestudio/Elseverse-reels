@@ -95,23 +95,25 @@
     },
     {
       "episode": "fast-02",
-      "status": "approved",
+      "status": "scrapped",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fast-02.mp4",
       "caption": "every step doubles your speed. step 28 is almost light speed.\n\nsend this to the friend who's always late\n\n#whatif #speed #physics #3danimation #elseverse",
       "comment": "where are u running to",
       "alt_text": "3D low-poly first-person what if animation: every step you run twice as fast, from a sidewalk to a highway, across the ocean, into space and close to the speed of light. Speed physics what if reel.",
       "post_date": "2026-12-28",
-      "slot": "am"
+      "slot": "am",
+      "note": "user scrapped it Dec 26 2026; do not post"
     },
     {
       "episode": "pizza-02",
-      "status": "approved",
+      "status": "scrapped",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-02.mp4",
       "caption": "one slice. twice the pizza. every time.\n\nsend this to the friend who always takes the last slice\n\n#whatif #pizza #newyork #3danimation #elseverse",
       "comment": "pineapple or no pineapple",
       "alt_text": "3D low-poly first-person what if animation: every slice you eat makes your pizza twice as big, from a kitchen in New York until it covers Manhattan. Funny food what if reel.",
       "post_date": "2026-12-28",
-      "slot": "pm"
+      "slot": "pm",
+      "note": "user scrapped it Dec 26 2026; do not post"
     },
     {
       "episode": "screentime-02",
