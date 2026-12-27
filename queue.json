@@ -85,7 +85,7 @@
     },
     {
       "episode": "strong-02",
-      "status": "approved",
+      "status": "posted",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/strong-02.mp4",
       "caption": "every second you get twice as strong. you can't turn it off.\n\nsend this to your gym friend\n\n#whatif #strength #physics #3danimation #elseverse",
       "comment": "what are u lifting first",
@@ -135,6 +135,16 @@
       "alt_text": "3D low-poly first-person what if animation: every New Year's Eve firework is twice as big as the last, from a rooftop spark to one that lights up the whole New York skyline. New Year fireworks what if reel.",
       "post_date": "2027-01-01",
       "slot": "am"
+    },
+    {
+      "episode": "window-01",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/window-01.mp4",
+      "caption": "never go to the window after a flash.\n\nthe light gets to you first. the blast is still coming.\n\nsend this to the person in your family who would 100% go look\n\n#whatif #meteor #survival #family #3danimation",
+      "comment": "who in your family is going straight to the window",
+      "alt_text": "First-person 3D animation of a family breakfast high above New York. Mum steals your bacon, the dog steals it from her, and your brother balances a spoon on his nose. A meteor flashes and everyone runs to the window while a counter shows the blast is 20 seconds away. A wall of dust crosses the city. You pull your brother, the dog and mum under the table just before the window blows in. Everyone is fine and mum's coffee isn't spilled. Then there is a second flash, and mum heads for the window again.",
+      "post_date": "2026-12-27",
+      "slot": "pm"
     }
   ]
 }
