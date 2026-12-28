@@ -169,13 +169,14 @@
     },
     {
       "episode": "meg-02",
-      "status": "posted",
+      "status": "taken_down",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/meg-02.mp4",
       "caption": "she said it can't come on land.\n\nsend this to someone who's never going in the ocean again\n\nvoices: elevenlabs\n#whatif #megalodon #shark #ocean #3danimation",
       "comment": "orcas actually do this. they slide onto the beach to grab seals. so no, the sand isn't safe",
       "media_id": "18134083264855117",
       "post_date": "2026-12-28",
-      "slot": "pm"
+      "slot": "pm",
+      "problem": "10 views in 75 min, no longer in the account data on Dec 28 evening; new less-blood version waits for Rayner"
     }
   ]
 }
