@@ -208,6 +208,17 @@
       "alt_text": "First-person 3D animation at a Miami beach. You play in the water with your little brother in a yellow ring when a giant megalodon shadow passes under you, a pier collapses, and everyone runs. The shark launches onto the sand, the picture turns black and white, and it drags a lifeguard back toward the sea before opening its jaws.",
       "post_date": "2026-12-29",
       "slot": "pm"
+    },
+    {
+      "episode": "sun-01",
+      "status": "approved",
+      "note": "Trial: short length (26 s)",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/sun-01.mp4",
+      "caption": "the sun turns off and your best friend just goes \"there goes the moon\"\n\nsend this to the one you'd walk across a frozen ocean with\n\nvoices: elevenlabs\n#whatif #sun #space #ocean #3danimation",
+      "comment": "the moon part is actually true btw, it would go dark about a second after the sun because it only reflects it",
+      "alt_text": "First-person animation: a huge Sun over a packed beach switches off, stars and phone lights appear, the Moon goes dark, snow covers the palm trees, a wave freezes in mid-air, and you and your friend Mia walk past a ship stuck in the frozen ocean with a lantern until a gold light appears on the horizon and flickers out.",
+      "post_date": "2026-12-31",
+      "slot": "am"
     }
   ]
 }
