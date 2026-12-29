@@ -200,14 +200,15 @@
     },
     {
       "episode": "meg-02-v2",
-      "status": "approved",
+      "status": "posted",
       "note": "Replaces meg-02, which Rayner deleted. New, less bloody version with his own audio; he asked for this post on 29 Dec.",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/meg-02-v2.mp4",
       "caption": "\"it can't come on land.\" it can.\n\nsend this to someone who's never going in the ocean again\n\nvoices: elevenlabs\n#whatif #megalodon #shark #ocean #3danimation",
       "comment": "orcas actually do this. they slide onto the beach to grab seals. so no, the sand isn't safe",
       "alt_text": "First-person 3D animation at a Miami beach. You play in the water with your little brother in a yellow ring when a giant megalodon shadow passes under you, a pier collapses, and everyone runs. The shark launches onto the sand, the picture turns black and white, and it drags a lifeguard back toward the sea before opening its jaws.",
       "post_date": "2026-12-29",
-      "slot": "pm"
+      "slot": "pm",
+      "media_id": "17897467188653077"
     },
     {
       "episode": "sun-01",
