@@ -180,7 +180,7 @@
     },
     {
       "episode": "stars-03",
-      "status": "approved",
+      "status": "posted",
       "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/stars-03.mp4",
       "caption": "it ate orion first. what would you offer it?\n\nsend this to someone who would go back for the dog\n\nvoices: elevenlabs\n#whatif #space #stars #scifi #3danimation",
       "comment": "the way it took the marshmallow so politely after eating the entire sky",
@@ -219,6 +219,36 @@
       "comment": "the moon part is actually true btw, it would go dark about a second after the sun because it only reflects it",
       "alt_text": "First-person animation: a huge Sun over a packed beach switches off, stars and phone lights appear, the Moon goes dark, snow covers the palm trees, a wave freezes in mid-air, and you and your friend Mia walk past a ship stuck in the frozen ocean with a lantern until a gold light appears on the horizon and flickers out.",
       "post_date": "2026-12-31",
+      "slot": "am"
+    },
+    {
+      "episode": "eye-01",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/eye-01.mp4",
+      "caption": "it only sees you when you move. so stay still until it blinks\n\nsend this to the friend who can never sit still\n\n#whatif #scary #megalophobia #sky #animation",
+      "comment": "i would've lasted about 4 seconds",
+      "alt_text": "First-person 3D animation on an American main street at golden hour. The clouds open like eyelids and one giant wet eye fills the sky. Everyone freezes while a countdown runs from 20 seconds to zero. A shopping trolley, a red car and a newspaper that move are pulled up into the pupil. Your friend Jay's phone lights up and the eye turns to you both. It comes closer, you see yourselves mirrored in it, and Jay lifts off the ground while you hold his wrist. The eye blinks and the street goes dark. Jay says: Run. Everyone runs, then the sky opens again with two eyes. Black.",
+      "post_date": "2026-12-31",
+      "slot": "pm"
+    },
+    {
+      "episode": "asteroid-02",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/asteroid-02.mp4",
+      "caption": "the asteroid hit an hour ago. the wave is only getting here now.\n\nsend this to the friend who'd stop to save the baby dinosaur\n\n#whatif #dinosaurs #asteroid #tsunami #3danimation",
+      "comment": "the baby calling out and the herd calling back is what got me",
+      "alt_text": "First-person 3D animation 66 million years ago. You feed a baby long-neck dinosaur on a beach when the asteroid hits. The ground cracks, the jungle is flattened and a giant wave chases you, a T. rex and running dinosaurs. You ride a long-neck to a cliff with the baby. Seven days later, under a red sky full of ash, the baby calls out and its herd appears.",
+      "post_date": "2027-01-02",
+      "slot": "am"
+    },
+    {
+      "episode": "stop-04",
+      "status": "approved",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/stop-04.mp4",
+      "caption": "earth stopped for 1 second. he was 10 minutes from landing.\n\nsend this to whoever always picks you up from the airport\n\nvoices: elevenlabs\n#whatif #earth #physics #plane #3danimation",
+      "comment": "new york is moving at about 790 mph right now. you just can't feel it",
+      "alt_text": "First-person 3D animation from a plane window seat over New York. Earth's spin drops from 790 mph to 0, water flies out of your cup, and skyscrapers snap and topple. The plane loses its engines, a giant wave crosses the city, and the stranger beside you takes your hand and says: tell her I was almost there.",
+      "post_date": "2027-01-03",
       "slot": "am"
     }
   ]
