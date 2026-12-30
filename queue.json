@@ -195,7 +195,7 @@
       "caption": "you get one hour. who are you sitting on the roof with?\n\nsend this to them.\n\nvoices: elevenlabs\n#whatif #moon #space #dad #3danimation",
       "comment": "he told me not to look up. i looked up",
       "alt_text": "First-person 3D animation on a roof in a small beach town at night. A giant Moon sinks toward the houses while a countdown runs from 60 minutes to zero. The sea floods the street and carries off cars and boats, the Moon cracks with glowing orange lines, the lights go out and roof tiles float up. Dad, in glasses, turns your face to him and says: Don't look up. Look at me. The Moon fills his glasses. You look up at grey rock rushing at you, then black.",
-      "post_date": "2026-12-30",
+      "post_date": "2027-01-03",
       "slot": "pm"
     },
     {
@@ -260,6 +260,17 @@
       "alt_text": "First-person 3D animation in a sunny lakeside park. Gravity stops for 5 seconds: cars, a bus and the whole lake float up with you and your little brother Leo. It slams back while you both cling to a flagpole. Then it happens again, and a river with a sailboat and fish lifts over your heads before everything crashes down. Leo says: best day ever. The countdown starts again.",
       "post_date": "2027-01-04",
       "slot": "am"
+    },
+    {
+      "episode": "war-02",
+      "status": "approved",
+      "note": "No-song version. Rayner: 'yez, u post' (30 Dec, 6:57pm).",
+      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/war-02.mp4",
+      "caption": "only one earth survives. we fired first.\n\nsend this to who you'd want holding the second key\n\nvoices: elevenlabs\n#whatif #pov #scifi #space #3danimation",
+      "comment": "real talk, you'd need over 10 trillion times every nuke on earth to blow up a planet. good thing it's 2387",
+      "alt_text": "First-person 3D animation from a soldier's body camera in the year 2387. A second Earth fills a red sky, about to hit ours. You and your friend Kai fight through a burning city, take a launch remote from a commander, escape a giant walking tank through a ruined subway, and turn two keys together. The missile destroys the other Earth. The sky turns blue as debris falls, and nobody celebrates.",
+      "post_date": "2026-12-30",
+      "slot": "pm"
     }
   ]
 }
