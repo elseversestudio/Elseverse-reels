@@ -212,14 +212,15 @@
   },
   {
    "episode": "sun-01",
-   "status": "approved",
+   "status": "posted",
    "note": "Trial: short length (26 s)",
    "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/sun-01.mp4",
    "caption": "the sun turns off and your best friend just goes \"there goes the moon\"\n\nsend this to the one you'd walk across a frozen ocean with\n\nvoices: elevenlabs\n#whatif #sun #space #ocean #3danimation",
    "comment": "the moon part is actually true btw, it would go dark about a second after the sun because it only reflects it",
    "alt_text": "First-person animation: a huge Sun over a packed beach switches off, stars and phone lights appear, the Moon goes dark, snow covers the palm trees, a wave freezes in mid-air, and you and your friend Mia walk past a ship stuck in the frozen ocean with a lantern until a gold light appears on the horizon and flickers out.",
    "post_date": "2026-12-31",
-   "slot": "am"
+   "slot": "am",
+   "media_id": "18032002988924043"
   },
   {
    "episode": "eye-01",
@@ -263,8 +264,8 @@
   },
   {
    "episode": "war-02",
-   "status": "deleted",
-   "note": "Replaced by war-02-short on 31 Dec, on Rayner's request.",
+   "status": "rayner_deletes_himself",
+   "note": "Replaced by war-02-short. Our tool cannot delete posts, so Rayner removes it in the app. Still live as of 31 Dec 2:20pm.",
    "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/war-02.mp4",
    "caption": "only one earth survives. we fired first.\n\nsend this to who you'd want holding the second key\n\nvoices: elevenlabs\n#whatif #pov #scifi #space #3danimation",
    "comment": "real talk, you'd need over 10 trillion times every nuke on earth to blow up a planet. good thing it's 2387",
@@ -278,7 +279,7 @@
    "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/war-short-2.mp4",
    "media_id": "18121644344110133",
    "posted_at": "2026-12-31T14:14+08:00",
-   "note": "31 s cut, commander trimmed, no song. Rayner asked for this post and for the 74 s original (18133803976882716) to be deleted."
+   "note": "31 s cut, commander trimmed, no song. Posted on Rayner's request."
   }
  ]
 }
