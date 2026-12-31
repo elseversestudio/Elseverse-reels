@@ -1,276 +1,284 @@
 {
-  "_how": "Only reels the user approved in chat are listed here. The daily post task posts the entry whose post_date (Singapore date) is today, once. status: approved = waiting, posted = done.",
-  "reels": [
-    {
-      "episode": "snooze-01",
-      "reel": 7,
-      "post_date": "2026-12-17",
-      "status": "posted",
-      "media_id": "18111779714526046"
-    },
-    {
-      "episode": "santa-02",
-      "reel": 8,
-      "post_date": "2026-12-23",
-      "slot": "am",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/santa-02.mp4",
-      "caption": "he just wanted his presents 💀\n\nsend this to the friend who's definitely getting coal\n\nvoices: elevenlabs\n#whatif #santa #christmas #3danimation #elseverse",
-      "comment": "be honest are u getting coal this year",
-      "alt_text": "3D low-poly what if animation: what if Santa delivered presents at real speed. Santa's sleigh hits 3,000 miles per second, breaks the sound barrier over a snowy city at night, the reindeer noses glow red-hot, and 26,000 presents a second smash through rooftops until Miguel opens his gift and finds a lump of coal. Funny Christmas what if reel."
-    },
-    {
-      "episode": "pizza-01",
-      "reel": 9,
-      "post_date": "2026-12-24",
-      "slot": "am",
-      "status": "replaced by pizza-02",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-01.mp4",
-      "caption": "he just wanted one more slice 💀\n\nsend this to the friend who always eats the last slice\n\nvoices: elevenlabs\n#whatif #pizza #3danimation #elseverse",
-      "comment": "pineapple on pizza: yes or no",
-      "alt_text": "3D low-poly what if animation: every slice Miguel eats makes his pizza twice as big. It grows from a 14 inch pizza in his kitchen to bursting through his front door, towering over a city bus, covering whole New York blocks, and finally covering all of Manhattan, until the last slice turns out to have pineapple on it. Funny food what if reel."
-    },
-    {
-      "episode": "boss-01",
-      "reel": 10,
-      "post_date": "2026-12-24",
-      "slot": "am",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/boss-01.mp4",
-      "caption": "he was only 2 hours late 💀\n\nsend this to the friend who's always late\n\nvoices: elevenlabs\n#whatif #work #3danimation #elseverse",
-      "comment": "how many times do u hit snooze be real",
-      "alt_text": "3D low-poly what if animation: every time Miguel hits snooze, his boss gets twice as angry. The boss slams his desk, smashes the office window, climbs into a giant yellow mech and stomps through New York, then grows taller than the skyline, until Miguel walks into the wrecked office at 9:47 with a coffee and says traffic was crazy. Funny work what if reel."
-    },
-    {
-      "episode": "twin-01",
-      "reel": 21,
-      "post_date": "2026-12-25",
-      "slot": "am",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/twin-01.mp4",
-      "caption": "a second earth showed up in the sky. we had 21 hours.\n\nsend this to the person you'd spend them with\n\n#whatif #space #physics #3danimation #elseverse",
-      "comment": "what would u do with ur last 21 hours",
-      "alt_text": "3D low-poly first-person what if animation: what if a second Earth hit ours. A twin Earth appears over a crowded Coney Island beach in New York, the ocean pulls back and returns as a tsunami through Manhattan, and in the last minute strangers sit together on a bench watching the upside-down city of the other Earth fill the sky before the two planets collide. Physics disaster what if reel."
-    },
-    {
-      "episode": "dig-02",
-      "status": "user_posts_with_song",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/dig-02.mp4",
-      "caption": "you dug straight down and didn't stop.\n\nsend this to the friend who'd actually try it\n\n#whatif #science #physics #3danimation #elseverse",
-      "comment": "how deep are u going before u quit",
-      "alt_text": "3D low-poly first-person what if animation: what if you dug through the Earth. You fall past a New York subway, crystals and glowing rock to the weightless centre of the Earth, then burst out into the Indian Ocean at night. Physics what if reel.",
-      "post_date": "2026-12-26",
-      "slot": "pm"
-    },
-    {
-      "episode": "blackhole-02",
-      "status": "user_posts_with_song",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/blackhole-02.mp4",
-      "caption": "1 second for you. 1 year for everyone you love.\n\nsend this to the person you'd miss the most\n\n#whatif #space #physics #3danimation #elseverse",
-      "comment": "who are u texting first",
-      "alt_text": "3D low-poly first-person what if animation: falling into a black hole where 1 second equals 1 year on Earth. Messages from a friend, Sam, keep arriving as he grows old while only seconds pass for you. Space physics what if reel.",
-      "post_date": "2026-12-26",
-      "slot": "am"
-    },
-    {
-      "episode": "lasthuman-02",
-      "status": "scrapped",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/lasthuman-02.mp4",
-      "caption": "everyone's gone. you have a billion years.\n\nsend this to the one person you'd want there\n\n#whatif #space #physics #3danimation #elseverse",
-      "comment": "what are u doing on day 1",
-      "alt_text": "3D low-poly first-person what if animation: the last human alive for a billion years. New York crumbles, forests and deserts take over, and the Sun slowly swells in the sky. Future of Earth what if reel.",
-      "post_date": "2026-12-27",
-      "slot": "am",
-      "note": "user scrapped it Dec 26 2026; do not post"
-    },
-    {
-      "episode": "strong-02",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/strong-02.mp4",
-      "caption": "every second you get twice as strong. you can't turn it off.\n\nsend this to your gym friend\n\n#whatif #strength #physics #3danimation #elseverse",
-      "comment": "what are u lifting first",
-      "alt_text": "3D low-poly first-person what if animation: every second you get twice as strong, from breaking your own front door to lifting a car, a city bus, a skyscraper and the Moon, then trying to be gentle with your dog. Superpower physics what if reel.",
-      "post_date": "2026-12-27",
-      "slot": "am"
-    },
-    {
-      "episode": "fast-02",
-      "status": "scrapped",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fast-02.mp4",
-      "caption": "every step doubles your speed. step 28 is almost light speed.\n\nsend this to the friend who's always late\n\n#whatif #speed #physics #3danimation #elseverse",
-      "comment": "where are u running to",
-      "alt_text": "3D low-poly first-person what if animation: every step you run twice as fast, from a sidewalk to a highway, across the ocean, into space and close to the speed of light. Speed physics what if reel.",
-      "post_date": "2026-12-28",
-      "slot": "am",
-      "note": "user scrapped it Dec 26 2026; do not post"
-    },
-    {
-      "episode": "pizza-02",
-      "status": "scrapped",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-02.mp4",
-      "caption": "one slice. twice the pizza. every time.\n\nsend this to the friend who always takes the last slice\n\n#whatif #pizza #newyork #3danimation #elseverse",
-      "comment": "pineapple or no pineapple",
-      "alt_text": "3D low-poly first-person what if animation: every slice you eat makes your pizza twice as big, from a kitchen in New York until it covers Manhattan. Funny food what if reel.",
-      "post_date": "2026-12-28",
-      "slot": "pm",
-      "note": "user scrapped it Dec 26 2026; do not post"
-    },
-    {
-      "episode": "screentime-02",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/screentime-02.mp4",
-      "caption": "you just wanted to check one thing.\n\nsend this to the friend who's always on their phone\n\n#whatif #screentime #phone #3danimation #elseverse",
-      "comment": "drop ur screen time today",
-      "alt_text": "3D low-poly first-person what if animation: every time you check your phone your screen time doubles, and each time you look up the room is years older. Phone addiction what if reel.",
-      "post_date": "2026-12-29",
-      "slot": "am"
-    },
-    {
-      "episode": "fireworks-02",
-      "status": "approved",
-      "only_on": "2027-01-01 am",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fireworks-02.mp4",
-      "caption": "every firework is twice as big as the last one.\n\nsend this to the friend who always buys too many\n\n#whatif #newyear #fireworks #3danimation #elseverse",
-      "comment": "would u light the last one",
-      "alt_text": "3D low-poly first-person what if animation: every New Year's Eve firework is twice as big as the last, from a rooftop spark to one that lights up the whole New York skyline. New Year fireworks what if reel.",
-      "post_date": "2027-01-01",
-      "slot": "am"
-    },
-    {
-      "episode": "window-01",
-      "status": "scrapped",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/window-01.mp4",
-      "caption": "never go to the window after a flash.\n\nthe light gets to you first. the blast is still coming.\n\nsend this to the person in your family who would 100% go look\n\n#whatif #meteor #survival #family #3danimation",
-      "comment": "who in your family is going straight to the window",
-      "alt_text": "First-person 3D animation of a family breakfast high above New York. Mum steals your bacon, the dog steals it from her, and your brother balances a spoon on his nose. A meteor flashes and everyone runs to the window while a counter shows the blast is 20 seconds away. A wall of dust crosses the city. You pull your brother, the dog and mum under the table just before the window blows in. Everyone is fine and mum's coffee isn't spilled. Then there is a second flash, and mum heads for the window again.",
-      "post_date": "2026-12-27",
-      "slot": "pm"
-    },
-    {
-      "episode": "dark-03",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/dark-03.mp4",
-      "caption": "mom or your best friend?\n\nyou get one. comment A or B.\npart 2 is whatever you pick.\n\nvoices: elevenlabs\n#whatif #scary #horror #ohio #3danimation",
-      "comment": "ok go back to 0:47 and look behind him. how is your friend already at the car",
-      "media_id": "18126700076075120",
-      "post_date": "2026-12-28",
-      "slot": "am"
-    },
-    {
-      "episode": "rain-02",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/rain-02.mp4",
-      "caption": "what if the rain never stopped?\n\nday 1, she draws the sun. year 9, the whole city is under our boat.\n\nsend this to the person you'd want in the boat with you.\n\n#whatif #seattle #rain #apocalypse #3danimation",
-      "comment": "ok so all the water in the sky falling at once would only be about an inch lol, so seattle is safe. but which roof are you claiming?",
-      "alt_text": "First-person 3D animation. A dad and his young daughter in a yellow raincoat live through nine years of rain in Seattle: their living room floods, they move into an overgrown office tower, a skyscraper falls, and they row a small boat to the top of the drowned Space Needle. The view cuts further and further out over a whole city under water, with streets and hundreds of buildings visible below the surface, a few ivy-covered towers above it, and a snowy mountain behind.",
-      "post_date": "2026-12-28",
-      "slot": "pm",
-      "media_id": "17921286219497685"
-    },
-    {
-      "episode": "meg-02",
-      "status": "taken_down",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/meg-02.mp4",
-      "caption": "she said it can't come on land.\n\nsend this to someone who's never going in the ocean again\n\nvoices: elevenlabs\n#whatif #megalodon #shark #ocean #3danimation",
-      "comment": "orcas actually do this. they slide onto the beach to grab seals. so no, the sand isn't safe",
-      "media_id": "18134083264855117",
-      "post_date": "2026-12-28",
-      "slot": "pm",
-      "problem": "10 views in 75 min, no longer in the account data on Dec 28 evening; new less-blood version waits for Rayner"
-    },
-    {
-      "episode": "stars-03",
-      "status": "posted",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/stars-03.mp4",
-      "caption": "it ate orion first. what would you offer it?\n\nsend this to someone who would go back for the dog\n\nvoices: elevenlabs\n#whatif #space #stars #scifi #3danimation",
-      "comment": "the way it took the marshmallow so politely after eating the entire sky",
-      "alt_text": "First-person animation on a Kansas farmhouse roof at night. A giant dark mouth eats Orion's belt, Saturn, the Milky Way and the Moon. Dad catches your arm as you slide off the roof, you escape in a pickup and pull the dog back in through the window. At sunrise it eats the Sun, then one huge eye opens and a starry tongue gently takes your marshmallow. One star comes back.",
-      "post_date": "2026-12-30",
-      "slot": "am"
-    },
-    {
-      "episode": "moon-01",
-      "status": "approved",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/moon-01.mp4",
-      "caption": "you get one hour. who are you sitting on the roof with?\n\nsend this to them.\n\nvoices: elevenlabs\n#whatif #moon #space #dad #3danimation",
-      "comment": "he told me not to look up. i looked up",
-      "alt_text": "First-person 3D animation on a roof in a small beach town at night. A giant Moon sinks toward the houses while a countdown runs from 60 minutes to zero. The sea floods the street and carries off cars and boats, the Moon cracks with glowing orange lines, the lights go out and roof tiles float up. Dad, in glasses, turns your face to him and says: Don't look up. Look at me. The Moon fills his glasses. You look up at grey rock rushing at you, then black.",
-      "post_date": "2027-01-03",
-      "slot": "pm"
-    },
-    {
-      "episode": "meg-02-v2",
-      "status": "posted",
-      "note": "Replaces meg-02, which Rayner deleted. New, less bloody version with his own audio; he asked for this post on 29 Dec.",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/meg-02-v2.mp4",
-      "caption": "\"it can't come on land.\" it can.\n\nsend this to someone who's never going in the ocean again\n\nvoices: elevenlabs\n#whatif #megalodon #shark #ocean #3danimation",
-      "comment": "orcas actually do this. they slide onto the beach to grab seals. so no, the sand isn't safe",
-      "alt_text": "First-person 3D animation at a Miami beach. You play in the water with your little brother in a yellow ring when a giant megalodon shadow passes under you, a pier collapses, and everyone runs. The shark launches onto the sand, the picture turns black and white, and it drags a lifeguard back toward the sea before opening its jaws.",
-      "post_date": "2026-12-29",
-      "slot": "pm",
-      "media_id": "17897467188653077"
-    },
-    {
-      "episode": "sun-01",
-      "status": "approved",
-      "note": "Trial: short length (26 s)",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/sun-01.mp4",
-      "caption": "the sun turns off and your best friend just goes \"there goes the moon\"\n\nsend this to the one you'd walk across a frozen ocean with\n\nvoices: elevenlabs\n#whatif #sun #space #ocean #3danimation",
-      "comment": "the moon part is actually true btw, it would go dark about a second after the sun because it only reflects it",
-      "alt_text": "First-person animation: a huge Sun over a packed beach switches off, stars and phone lights appear, the Moon goes dark, snow covers the palm trees, a wave freezes in mid-air, and you and your friend Mia walk past a ship stuck in the frozen ocean with a lantern until a gold light appears on the horizon and flickers out.",
-      "post_date": "2026-12-31",
-      "slot": "am"
-    },
-    {
-      "episode": "eye-01",
-      "status": "approved",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/eye-01.mp4",
-      "caption": "it only sees you when you move. so stay still until it blinks\n\nsend this to the friend who can never sit still\n\n#whatif #scary #megalophobia #sky #animation",
-      "comment": "i would've lasted about 4 seconds",
-      "alt_text": "First-person 3D animation on an American main street at golden hour. The clouds open like eyelids and one giant wet eye fills the sky. Everyone freezes while a countdown runs from 20 seconds to zero. A shopping trolley, a red car and a newspaper that move are pulled up into the pupil. Your friend Jay's phone lights up and the eye turns to you both. It comes closer, you see yourselves mirrored in it, and Jay lifts off the ground while you hold his wrist. The eye blinks and the street goes dark. Jay says: Run. Everyone runs, then the sky opens again with two eyes. Black.",
-      "post_date": "2026-12-31",
-      "slot": "pm"
-    },
-    {
-      "episode": "asteroid-02",
-      "status": "approved",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/asteroid-02.mp4",
-      "caption": "the asteroid hit an hour ago. the wave is only getting here now.\n\nsend this to the friend who'd stop to save the baby dinosaur\n\n#whatif #dinosaurs #asteroid #tsunami #3danimation",
-      "comment": "the baby calling out and the herd calling back is what got me",
-      "alt_text": "First-person 3D animation 66 million years ago. You feed a baby long-neck dinosaur on a beach when the asteroid hits. The ground cracks, the jungle is flattened and a giant wave chases you, a T. rex and running dinosaurs. You ride a long-neck to a cliff with the baby. Seven days later, under a red sky full of ash, the baby calls out and its herd appears.",
-      "post_date": "2027-01-02",
-      "slot": "am"
-    },
-    {
-      "episode": "stop-04",
-      "status": "approved",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/stop-04.mp4",
-      "caption": "earth stopped for 1 second. he was 10 minutes from landing.\n\nsend this to whoever always picks you up from the airport\n\nvoices: elevenlabs\n#whatif #earth #physics #plane #3danimation",
-      "comment": "new york is moving at about 790 mph right now. you just can't feel it",
-      "alt_text": "First-person 3D animation from a plane window seat over New York. Earth's spin drops from 790 mph to 0, water flies out of your cup, and skyscrapers snap and topple. The plane loses its engines, a giant wave crosses the city, and the stranger beside you takes your hand and says: tell her I was almost there.",
-      "post_date": "2027-01-03",
-      "slot": "am"
-    },
-    {
-      "episode": "grav-02",
-      "status": "approved",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/grav-02.mp4",
-      "caption": "gravity turned off for 5 seconds. then it did it again\n\nsend this to the sibling you'd grab first\n\nvoices: elevenlabs\n#whatif #gravity #physics #3danimation",
-      "comment": "he said best day ever. i was holding a flagpole",
-      "alt_text": "First-person 3D animation in a sunny lakeside park. Gravity stops for 5 seconds: cars, a bus and the whole lake float up with you and your little brother Leo. It slams back while you both cling to a flagpole. Then it happens again, and a river with a sailboat and fish lifts over your heads before everything crashes down. Leo says: best day ever. The countdown starts again.",
-      "post_date": "2027-01-04",
-      "slot": "am"
-    },
-    {
-      "episode": "war-02",
-      "status": "rayner_posts_himself",
-      "note": "No-song version. Rayner: 'yez, u post' (30 Dec, 6:57pm).",
-      "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/war-02.mp4",
-      "caption": "only one earth survives. we fired first.\n\nsend this to who you'd want holding the second key\n\nvoices: elevenlabs\n#whatif #pov #scifi #space #3danimation",
-      "comment": "real talk, you'd need over 10 trillion times every nuke on earth to blow up a planet. good thing it's 2387",
-      "alt_text": "First-person 3D animation from a soldier's body camera in the year 2387. A second Earth fills a red sky, about to hit ours. You and your friend Kai fight through a burning city, take a launch remote from a commander, escape a giant walking tank through a ruined subway, and turn two keys together. The missile destroys the other Earth. The sky turns blue as debris falls, and nobody celebrates.",
-      "post_date": "2026-12-30",
-      "slot": "pm"
-    }
-  ]
+ "_how": "Only reels the user approved in chat are listed here. The daily post task posts the entry whose post_date (Singapore date) is today, once. status: approved = waiting, posted = done.",
+ "reels": [
+  {
+   "episode": "snooze-01",
+   "reel": 7,
+   "post_date": "2026-12-17",
+   "status": "posted",
+   "media_id": "18111779714526046"
+  },
+  {
+   "episode": "santa-02",
+   "reel": 8,
+   "post_date": "2026-12-23",
+   "slot": "am",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/santa-02.mp4",
+   "caption": "he just wanted his presents 💀\n\nsend this to the friend who's definitely getting coal\n\nvoices: elevenlabs\n#whatif #santa #christmas #3danimation #elseverse",
+   "comment": "be honest are u getting coal this year",
+   "alt_text": "3D low-poly what if animation: what if Santa delivered presents at real speed. Santa's sleigh hits 3,000 miles per second, breaks the sound barrier over a snowy city at night, the reindeer noses glow red-hot, and 26,000 presents a second smash through rooftops until Miguel opens his gift and finds a lump of coal. Funny Christmas what if reel."
+  },
+  {
+   "episode": "pizza-01",
+   "reel": 9,
+   "post_date": "2026-12-24",
+   "slot": "am",
+   "status": "replaced by pizza-02",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-01.mp4",
+   "caption": "he just wanted one more slice 💀\n\nsend this to the friend who always eats the last slice\n\nvoices: elevenlabs\n#whatif #pizza #3danimation #elseverse",
+   "comment": "pineapple on pizza: yes or no",
+   "alt_text": "3D low-poly what if animation: every slice Miguel eats makes his pizza twice as big. It grows from a 14 inch pizza in his kitchen to bursting through his front door, towering over a city bus, covering whole New York blocks, and finally covering all of Manhattan, until the last slice turns out to have pineapple on it. Funny food what if reel."
+  },
+  {
+   "episode": "boss-01",
+   "reel": 10,
+   "post_date": "2026-12-24",
+   "slot": "am",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/boss-01.mp4",
+   "caption": "he was only 2 hours late 💀\n\nsend this to the friend who's always late\n\nvoices: elevenlabs\n#whatif #work #3danimation #elseverse",
+   "comment": "how many times do u hit snooze be real",
+   "alt_text": "3D low-poly what if animation: every time Miguel hits snooze, his boss gets twice as angry. The boss slams his desk, smashes the office window, climbs into a giant yellow mech and stomps through New York, then grows taller than the skyline, until Miguel walks into the wrecked office at 9:47 with a coffee and says traffic was crazy. Funny work what if reel."
+  },
+  {
+   "episode": "twin-01",
+   "reel": 21,
+   "post_date": "2026-12-25",
+   "slot": "am",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/twin-01.mp4",
+   "caption": "a second earth showed up in the sky. we had 21 hours.\n\nsend this to the person you'd spend them with\n\n#whatif #space #physics #3danimation #elseverse",
+   "comment": "what would u do with ur last 21 hours",
+   "alt_text": "3D low-poly first-person what if animation: what if a second Earth hit ours. A twin Earth appears over a crowded Coney Island beach in New York, the ocean pulls back and returns as a tsunami through Manhattan, and in the last minute strangers sit together on a bench watching the upside-down city of the other Earth fill the sky before the two planets collide. Physics disaster what if reel."
+  },
+  {
+   "episode": "dig-02",
+   "status": "user_posts_with_song",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/dig-02.mp4",
+   "caption": "you dug straight down and didn't stop.\n\nsend this to the friend who'd actually try it\n\n#whatif #science #physics #3danimation #elseverse",
+   "comment": "how deep are u going before u quit",
+   "alt_text": "3D low-poly first-person what if animation: what if you dug through the Earth. You fall past a New York subway, crystals and glowing rock to the weightless centre of the Earth, then burst out into the Indian Ocean at night. Physics what if reel.",
+   "post_date": "2026-12-26",
+   "slot": "pm"
+  },
+  {
+   "episode": "blackhole-02",
+   "status": "user_posts_with_song",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/blackhole-02.mp4",
+   "caption": "1 second for you. 1 year for everyone you love.\n\nsend this to the person you'd miss the most\n\n#whatif #space #physics #3danimation #elseverse",
+   "comment": "who are u texting first",
+   "alt_text": "3D low-poly first-person what if animation: falling into a black hole where 1 second equals 1 year on Earth. Messages from a friend, Sam, keep arriving as he grows old while only seconds pass for you. Space physics what if reel.",
+   "post_date": "2026-12-26",
+   "slot": "am"
+  },
+  {
+   "episode": "lasthuman-02",
+   "status": "scrapped",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/lasthuman-02.mp4",
+   "caption": "everyone's gone. you have a billion years.\n\nsend this to the one person you'd want there\n\n#whatif #space #physics #3danimation #elseverse",
+   "comment": "what are u doing on day 1",
+   "alt_text": "3D low-poly first-person what if animation: the last human alive for a billion years. New York crumbles, forests and deserts take over, and the Sun slowly swells in the sky. Future of Earth what if reel.",
+   "post_date": "2026-12-27",
+   "slot": "am",
+   "note": "user scrapped it Dec 26 2026; do not post"
+  },
+  {
+   "episode": "strong-02",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/strong-02.mp4",
+   "caption": "every second you get twice as strong. you can't turn it off.\n\nsend this to your gym friend\n\n#whatif #strength #physics #3danimation #elseverse",
+   "comment": "what are u lifting first",
+   "alt_text": "3D low-poly first-person what if animation: every second you get twice as strong, from breaking your own front door to lifting a car, a city bus, a skyscraper and the Moon, then trying to be gentle with your dog. Superpower physics what if reel.",
+   "post_date": "2026-12-27",
+   "slot": "am"
+  },
+  {
+   "episode": "fast-02",
+   "status": "scrapped",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fast-02.mp4",
+   "caption": "every step doubles your speed. step 28 is almost light speed.\n\nsend this to the friend who's always late\n\n#whatif #speed #physics #3danimation #elseverse",
+   "comment": "where are u running to",
+   "alt_text": "3D low-poly first-person what if animation: every step you run twice as fast, from a sidewalk to a highway, across the ocean, into space and close to the speed of light. Speed physics what if reel.",
+   "post_date": "2026-12-28",
+   "slot": "am",
+   "note": "user scrapped it Dec 26 2026; do not post"
+  },
+  {
+   "episode": "pizza-02",
+   "status": "scrapped",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/pizza-02.mp4",
+   "caption": "one slice. twice the pizza. every time.\n\nsend this to the friend who always takes the last slice\n\n#whatif #pizza #newyork #3danimation #elseverse",
+   "comment": "pineapple or no pineapple",
+   "alt_text": "3D low-poly first-person what if animation: every slice you eat makes your pizza twice as big, from a kitchen in New York until it covers Manhattan. Funny food what if reel.",
+   "post_date": "2026-12-28",
+   "slot": "pm",
+   "note": "user scrapped it Dec 26 2026; do not post"
+  },
+  {
+   "episode": "screentime-02",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/screentime-02.mp4",
+   "caption": "you just wanted to check one thing.\n\nsend this to the friend who's always on their phone\n\n#whatif #screentime #phone #3danimation #elseverse",
+   "comment": "drop ur screen time today",
+   "alt_text": "3D low-poly first-person what if animation: every time you check your phone your screen time doubles, and each time you look up the room is years older. Phone addiction what if reel.",
+   "post_date": "2026-12-29",
+   "slot": "am"
+  },
+  {
+   "episode": "fireworks-02",
+   "status": "approved",
+   "only_on": "2027-01-01 am",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/fireworks-02.mp4",
+   "caption": "every firework is twice as big as the last one.\n\nsend this to the friend who always buys too many\n\n#whatif #newyear #fireworks #3danimation #elseverse",
+   "comment": "would u light the last one",
+   "alt_text": "3D low-poly first-person what if animation: every New Year's Eve firework is twice as big as the last, from a rooftop spark to one that lights up the whole New York skyline. New Year fireworks what if reel.",
+   "post_date": "2027-01-01",
+   "slot": "am"
+  },
+  {
+   "episode": "window-01",
+   "status": "scrapped",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/window-01.mp4",
+   "caption": "never go to the window after a flash.\n\nthe light gets to you first. the blast is still coming.\n\nsend this to the person in your family who would 100% go look\n\n#whatif #meteor #survival #family #3danimation",
+   "comment": "who in your family is going straight to the window",
+   "alt_text": "First-person 3D animation of a family breakfast high above New York. Mum steals your bacon, the dog steals it from her, and your brother balances a spoon on his nose. A meteor flashes and everyone runs to the window while a counter shows the blast is 20 seconds away. A wall of dust crosses the city. You pull your brother, the dog and mum under the table just before the window blows in. Everyone is fine and mum's coffee isn't spilled. Then there is a second flash, and mum heads for the window again.",
+   "post_date": "2026-12-27",
+   "slot": "pm"
+  },
+  {
+   "episode": "dark-03",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/dark-03.mp4",
+   "caption": "mom or your best friend?\n\nyou get one. comment A or B.\npart 2 is whatever you pick.\n\nvoices: elevenlabs\n#whatif #scary #horror #ohio #3danimation",
+   "comment": "ok go back to 0:47 and look behind him. how is your friend already at the car",
+   "media_id": "18126700076075120",
+   "post_date": "2026-12-28",
+   "slot": "am"
+  },
+  {
+   "episode": "rain-02",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/rain-02.mp4",
+   "caption": "what if the rain never stopped?\n\nday 1, she draws the sun. year 9, the whole city is under our boat.\n\nsend this to the person you'd want in the boat with you.\n\n#whatif #seattle #rain #apocalypse #3danimation",
+   "comment": "ok so all the water in the sky falling at once would only be about an inch lol, so seattle is safe. but which roof are you claiming?",
+   "alt_text": "First-person 3D animation. A dad and his young daughter in a yellow raincoat live through nine years of rain in Seattle: their living room floods, they move into an overgrown office tower, a skyscraper falls, and they row a small boat to the top of the drowned Space Needle. The view cuts further and further out over a whole city under water, with streets and hundreds of buildings visible below the surface, a few ivy-covered towers above it, and a snowy mountain behind.",
+   "post_date": "2026-12-28",
+   "slot": "pm",
+   "media_id": "17921286219497685"
+  },
+  {
+   "episode": "meg-02",
+   "status": "taken_down",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/meg-02.mp4",
+   "caption": "she said it can't come on land.\n\nsend this to someone who's never going in the ocean again\n\nvoices: elevenlabs\n#whatif #megalodon #shark #ocean #3danimation",
+   "comment": "orcas actually do this. they slide onto the beach to grab seals. so no, the sand isn't safe",
+   "media_id": "18134083264855117",
+   "post_date": "2026-12-28",
+   "slot": "pm",
+   "problem": "10 views in 75 min, no longer in the account data on Dec 28 evening; new less-blood version waits for Rayner"
+  },
+  {
+   "episode": "stars-03",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/stars-03.mp4",
+   "caption": "it ate orion first. what would you offer it?\n\nsend this to someone who would go back for the dog\n\nvoices: elevenlabs\n#whatif #space #stars #scifi #3danimation",
+   "comment": "the way it took the marshmallow so politely after eating the entire sky",
+   "alt_text": "First-person animation on a Kansas farmhouse roof at night. A giant dark mouth eats Orion's belt, Saturn, the Milky Way and the Moon. Dad catches your arm as you slide off the roof, you escape in a pickup and pull the dog back in through the window. At sunrise it eats the Sun, then one huge eye opens and a starry tongue gently takes your marshmallow. One star comes back.",
+   "post_date": "2026-12-30",
+   "slot": "am"
+  },
+  {
+   "episode": "moon-01",
+   "status": "approved",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/moon-01.mp4",
+   "caption": "you get one hour. who are you sitting on the roof with?\n\nsend this to them.\n\nvoices: elevenlabs\n#whatif #moon #space #dad #3danimation",
+   "comment": "he told me not to look up. i looked up",
+   "alt_text": "First-person 3D animation on a roof in a small beach town at night. A giant Moon sinks toward the houses while a countdown runs from 60 minutes to zero. The sea floods the street and carries off cars and boats, the Moon cracks with glowing orange lines, the lights go out and roof tiles float up. Dad, in glasses, turns your face to him and says: Don't look up. Look at me. The Moon fills his glasses. You look up at grey rock rushing at you, then black.",
+   "post_date": "2027-01-03",
+   "slot": "pm"
+  },
+  {
+   "episode": "meg-02-v2",
+   "status": "posted",
+   "note": "Replaces meg-02, which Rayner deleted. New, less bloody version with his own audio; he asked for this post on 29 Dec.",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/meg-02-v2.mp4",
+   "caption": "\"it can't come on land.\" it can.\n\nsend this to someone who's never going in the ocean again\n\nvoices: elevenlabs\n#whatif #megalodon #shark #ocean #3danimation",
+   "comment": "orcas actually do this. they slide onto the beach to grab seals. so no, the sand isn't safe",
+   "alt_text": "First-person 3D animation at a Miami beach. You play in the water with your little brother in a yellow ring when a giant megalodon shadow passes under you, a pier collapses, and everyone runs. The shark launches onto the sand, the picture turns black and white, and it drags a lifeguard back toward the sea before opening its jaws.",
+   "post_date": "2026-12-29",
+   "slot": "pm",
+   "media_id": "17897467188653077"
+  },
+  {
+   "episode": "sun-01",
+   "status": "approved",
+   "note": "Trial: short length (26 s)",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/sun-01.mp4",
+   "caption": "the sun turns off and your best friend just goes \"there goes the moon\"\n\nsend this to the one you'd walk across a frozen ocean with\n\nvoices: elevenlabs\n#whatif #sun #space #ocean #3danimation",
+   "comment": "the moon part is actually true btw, it would go dark about a second after the sun because it only reflects it",
+   "alt_text": "First-person animation: a huge Sun over a packed beach switches off, stars and phone lights appear, the Moon goes dark, snow covers the palm trees, a wave freezes in mid-air, and you and your friend Mia walk past a ship stuck in the frozen ocean with a lantern until a gold light appears on the horizon and flickers out.",
+   "post_date": "2026-12-31",
+   "slot": "am"
+  },
+  {
+   "episode": "eye-01",
+   "status": "approved",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/eye-01.mp4",
+   "caption": "it only sees you when you move. so stay still until it blinks\n\nsend this to the friend who can never sit still\n\n#whatif #scary #megalophobia #sky #animation",
+   "comment": "i would've lasted about 4 seconds",
+   "alt_text": "First-person 3D animation on an American main street at golden hour. The clouds open like eyelids and one giant wet eye fills the sky. Everyone freezes while a countdown runs from 20 seconds to zero. A shopping trolley, a red car and a newspaper that move are pulled up into the pupil. Your friend Jay's phone lights up and the eye turns to you both. It comes closer, you see yourselves mirrored in it, and Jay lifts off the ground while you hold his wrist. The eye blinks and the street goes dark. Jay says: Run. Everyone runs, then the sky opens again with two eyes. Black.",
+   "post_date": "2026-12-31",
+   "slot": "pm"
+  },
+  {
+   "episode": "asteroid-02",
+   "status": "approved",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/asteroid-02.mp4",
+   "caption": "the asteroid hit an hour ago. the wave is only getting here now.\n\nsend this to the friend who'd stop to save the baby dinosaur\n\n#whatif #dinosaurs #asteroid #tsunami #3danimation",
+   "comment": "the baby calling out and the herd calling back is what got me",
+   "alt_text": "First-person 3D animation 66 million years ago. You feed a baby long-neck dinosaur on a beach when the asteroid hits. The ground cracks, the jungle is flattened and a giant wave chases you, a T. rex and running dinosaurs. You ride a long-neck to a cliff with the baby. Seven days later, under a red sky full of ash, the baby calls out and its herd appears.",
+   "post_date": "2027-01-02",
+   "slot": "am"
+  },
+  {
+   "episode": "stop-04",
+   "status": "approved",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/stop-04.mp4",
+   "caption": "earth stopped for 1 second. he was 10 minutes from landing.\n\nsend this to whoever always picks you up from the airport\n\nvoices: elevenlabs\n#whatif #earth #physics #plane #3danimation",
+   "comment": "new york is moving at about 790 mph right now. you just can't feel it",
+   "alt_text": "First-person 3D animation from a plane window seat over New York. Earth's spin drops from 790 mph to 0, water flies out of your cup, and skyscrapers snap and topple. The plane loses its engines, a giant wave crosses the city, and the stranger beside you takes your hand and says: tell her I was almost there.",
+   "post_date": "2027-01-03",
+   "slot": "am"
+  },
+  {
+   "episode": "grav-02",
+   "status": "approved",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/grav-02.mp4",
+   "caption": "gravity turned off for 5 seconds. then it did it again\n\nsend this to the sibling you'd grab first\n\nvoices: elevenlabs\n#whatif #gravity #physics #3danimation",
+   "comment": "he said best day ever. i was holding a flagpole",
+   "alt_text": "First-person 3D animation in a sunny lakeside park. Gravity stops for 5 seconds: cars, a bus and the whole lake float up with you and your little brother Leo. It slams back while you both cling to a flagpole. Then it happens again, and a river with a sailboat and fish lifts over your heads before everything crashes down. Leo says: best day ever. The countdown starts again.",
+   "post_date": "2027-01-04",
+   "slot": "am"
+  },
+  {
+   "episode": "war-02",
+   "status": "deleted",
+   "note": "Replaced by war-02-short on 31 Dec, on Rayner's request.",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/war-02.mp4",
+   "caption": "only one earth survives. we fired first.\n\nsend this to who you'd want holding the second key\n\nvoices: elevenlabs\n#whatif #pov #scifi #space #3danimation",
+   "comment": "real talk, you'd need over 10 trillion times every nuke on earth to blow up a planet. good thing it's 2387",
+   "alt_text": "First-person 3D animation from a soldier's body camera in the year 2387. A second Earth fills a red sky, about to hit ours. You and your friend Kai fight through a burning city, take a launch remote from a commander, escape a giant walking tank through a ruined subway, and turn two keys together. The missile destroys the other Earth. The sky turns blue as debris falls, and nobody celebrates.",
+   "post_date": "2026-12-30",
+   "slot": "pm"
+  },
+  {
+   "episode": "war-02-short",
+   "status": "posted",
+   "video_url": "https://raw.githubusercontent.com/elseversestudio/elseverse-reels/main/reels/war-short-2.mp4",
+   "media_id": "18121644344110133",
+   "posted_at": "2026-12-31T14:14+08:00",
+   "note": "31 s cut, commander trimmed, no song. Rayner asked for this post and for the 74 s original (18133803976882716) to be deleted."
+  }
+ ]
 }
